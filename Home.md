@@ -3,7 +3,7 @@
 | Integrantes | Correo @uniandes | Usuario de GitHub | 
 | ----------- | ---------------- | ----------------- | 
 | Joan Sebastian Pineda | js.pinedas1@uniandes.edu.co | JsPinedas1 | 
-| Ivan Dario Sanchez | id.sanchez2@uniandes.edu.co | IvanDSanchezC | 
+| Iván Darío Sánchez | id.sanchez2@uniandes.edu.co | IvanDSanchezC | 
 | Diego Armando Martin | da.martin2@uniandes.edu.co | diegomartin81 | 
 | Daniel Felipe Henao | df.henaot1@uniandes.edu.co | dhenaotoro |
 
