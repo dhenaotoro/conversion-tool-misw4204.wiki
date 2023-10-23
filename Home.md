@@ -11,7 +11,7 @@
 
 A continuación, se adjuntan los entregables de la semana 2.
 
-* [_**Proyecto 1 entrega 1 - Arquitectura, conclusiones y consideraciones**_](https://uniandes-my.sharepoint.com/:b:/r/personal/id_sanchez2_uniandes_edu_co/Documents/Desarrollo%20de%20Software%20en%20la%20Nube/Semana%202/Proyecto%201%20entrega%201%20-%20Arquitectura,%20conclusiones%20y%20consideraciones.pdf?csf=1&web=1&e=71XHk7)
+* [_**Proyecto 1 entrega 1 - Arquitectura, conclusiones y consideraciones**_](https://uniandes-my.sharepoint.com/:b:/r/personal/id_sanchez2_uniandes_edu_co/Documents/Desarrollo%20de%20Software%20en%20la%20Nube/Semana%202/Proyecto%201%20entrega%201%20-%20Arquitectura,%20conclusiones%20y%20consideraciones.pdf?csf=1&web=1&e=KzLH3X)
 * [_**Análisis de capacidad**_]()
 * [_**Documentación Postman**_]()
 * [_**Video de sustentación**_]()
