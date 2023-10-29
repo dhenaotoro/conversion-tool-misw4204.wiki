@@ -16,3 +16,10 @@ A continuación, se adjuntan los entregables de la semana 2.
 * [_**Documentación Postman Collection**_](https://uniandes-my.sharepoint.com/:u:/g/personal/id_sanchez2_uniandes_edu_co/ER3zxgfh26FHnvuIvaYxnYQB1hlXmIhzYES2-KqCInn5SA?e=G8YIwh)
 * [_**Documentación Postman Environment**_](https://uniandes-my.sharepoint.com/personal/id_sanchez2_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=060f425af33d4f4a91300d117e7ca160&e=Edpu75)
 * [_**Video de sustentación**_](https://uniandes-my.sharepoint.com/:v:/r/personal/id_sanchez2_uniandes_edu_co/Documents/Desarrollo%20de%20Software%20en%20la%20Nube/Semana%202/Presentaci%C3%B3n%20aplicaci%C3%B3n.mov?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=iELofm)
+
+## Semana 2
+
+A continuación, se adjuntan los entregables de la semana 3.
+* [_**Google Cloud - Arquitectura, conclusiones y consideraciones**_]()
+* [_**Google Cloud - Escenarios y pruebas de estrés API REST y Batch**_]()
+* [_**Video de sustentación**_]()
