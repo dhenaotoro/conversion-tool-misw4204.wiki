@@ -27,6 +27,6 @@ A continuación, se adjuntan los entregables de la semana 3.
 ## Semana 5
 
 A continuación, se adjuntan los entregables de la semana 5.
-* [_**Google Cloud - Arquitectura, conclusiones y consideraciones**_](https://uniandes-my.sharepoint.com/:b:/r/personal/id_sanchez2_uniandes_edu_co/Documents/Desarrollo%20de%20Software%20en%20la%20Nube/Semana%205/Arquitectura,%20conclusiones%20y%20consideraciones.pdf?csf=1&web=1&e=oXMjZv)
-* [_**Google Cloud - Escenarios y pruebas de estrés API REST y Batch**_](https://uniandes-my.sharepoint.com/:b:/r/personal/id_sanchez2_uniandes_edu_co/Documents/Desarrollo%20de%20Software%20en%20la%20Nube/Semana%205/Escenario%20y%20Pruebas%20de%20Estre%CC%81s%20API%20REST%20y%20Batch.pdf?csf=1&web=1&e=VXZtmB)
+* [_**Google Cloud - Arquitectura, conclusiones y consideraciones**_](https://uniandes-my.sharepoint.com/:b:/r/personal/id_sanchez2_uniandes_edu_co/Documents/Desarrollo%20de%20Software%20en%20la%20Nube/Semana%205/Arquitectura,%20conclusiones%20y%20consideraciones.pdf?csf=1&web=1&e=YDflvG)
+* [_**Google Cloud - Escenarios y pruebas de estrés API REST y Batch**_](https://uniandes-my.sharepoint.com/:b:/r/personal/id_sanchez2_uniandes_edu_co/Documents/Desarrollo%20de%20Software%20en%20la%20Nube/Semana%205/Escenario%20y%20Pruebas%20de%20Estre%CC%81s%20API%20REST%20y%20Batch.pdf?csf=1&web=1&e=A6FyZ2)
 * [_**Video de sustentación**_](https://uniandes-my.sharepoint.com/personal/id_sanchez2_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fid%5Fsanchez2%5Funiandes%5Fedu%5Fco%2FDocuments%2FDesarrollo%20de%20Software%20en%20la%20Nube%2FSemana%205%2FVideoSustentacionSemana5%2Emov&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
