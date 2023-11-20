@@ -35,5 +35,5 @@ A continuación, se adjuntan los entregables de la semana 5.
 
 A continuación, se adjuntan los entregables de la semana 6.
 * [_**Google Cloud - Arquitectura, conclusiones y consideraciones**_](https://uniandes-my.sharepoint.com/:b:/r/personal/id_sanchez2_uniandes_edu_co/Documents/Desarrollo%20de%20Software%20en%20la%20Nube/Semana%206/Arquitectura,%20conclusiones%20y%20consideraciones.pdf?csf=1&web=1&e=iQjBqe)
-* [_**Google Cloud - Escenarios y pruebas de estrés API REST y Batch**_]()
+* [_**Google Cloud - Escenarios y pruebas de estrés API REST y Batch**_](https://uniandes-my.sharepoint.com/:b:/r/personal/id_sanchez2_uniandes_edu_co/Documents/Desarrollo%20de%20Software%20en%20la%20Nube/Semana%206/Escenario%20y%20Pruebas%20de%20Estre%CC%81s%20API%20REST%20y%20Batch.pdf?csf=1&web=1&e=A4aeOY)
 * [_**Video de sustentación**_]()
